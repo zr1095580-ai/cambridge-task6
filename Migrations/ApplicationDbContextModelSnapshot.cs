@@ -1,0 +1,1 @@
+using Microsoft.EntityFrameworkCore; using Microsoft.EntityFrameworkCore.Infrastructure; using Cambridge.Api.Data; namespace Cambridge.Api.Migrations; [DbContext(typeof(ApplicationDbContext))] public class ApplicationDbContextModelSnapshot : ModelSnapshot { protected override void BuildModel(ModelBuilder b) => ApplicationDbContext.Configure(b); }

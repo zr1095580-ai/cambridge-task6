@@ -1,0 +1,1 @@
+namespace Cambridge.Api.Enums; public enum ActorType { Admin, TrainingCenter }

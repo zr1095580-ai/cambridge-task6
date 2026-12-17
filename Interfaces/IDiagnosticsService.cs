@@ -1,0 +1,1 @@
+using Cambridge.Api.DTOs; namespace Cambridge.Api.Interfaces; public interface IDiagnosticsService { Task<bool> Connected(); Task<SummaryDto> Summary(); Task<List<CenterDto>> Centers(); }

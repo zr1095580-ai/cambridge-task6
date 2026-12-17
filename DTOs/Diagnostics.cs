@@ -1,0 +1,1 @@
+namespace Cambridge.Api.DTOs; public record HealthDto(string Status); public record SummaryDto(int TrainingCenters,int Trainers,int Students,int Courses,int CertificateRequests,int Certificates,int CertificateStatusHistories,int PointsConfigurations); public record CenterDto(int Id,string Name,int TrainerCount,int StudentCount,int CourseCount);
